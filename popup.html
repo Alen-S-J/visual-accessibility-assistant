@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Accessibility Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Visual Accessibility Assistant</h1>
+      <p class="subtitle">AI-powered web content description</p>
+    </header>
+    
+    <div class="controls">
+      <button id="describePage" class="btn btn-primary">
+        <span class="icon">🔍</span>
+        Describe Page
+      </button>
+      <button id="describeImages" class="btn btn-secondary">
+        <span class="icon">🖼️</span>
+        Describe Images
+      </button>
+      <button id="describeLayout" class="btn btn-secondary">
+        <span class="icon">📐</span>
+        Describe Layout
+      </button>
+    </div>
+
+    <div class="settings">
+      <h2>Settings</h2>
+      <div class="setting-item">
+        <label for="verbosity">Description Verbosity:</label>
+        <select id="verbosity">
+          <option value="concise">Concise</option>
+          <option value="moderate" selected>Moderate</option>
+          <option value="detailed">Detailed</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label for="autoDescribe">
+          <input type="checkbox" id="autoDescribe">
+          Auto-describe on page load
+        </label>
+      </div>
+      <div class="setting-item">
+        <label for="enableNarration">
+          <input type="checkbox" id="enableNarration" checked>
+          Enable text-to-speech narration
+        </label>
+      </div>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+    
+    <div id="output" class="output hidden">
+      <h3>Description:</h3>
+      <div id="description" class="description"></div>
+    </div>
+
+    <footer>
+      <button id="clearOutput" class="btn btn-text">Clear</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
+

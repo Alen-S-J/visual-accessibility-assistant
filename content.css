@@ -1,0 +1,25 @@
+/* Content script styles for Visual Accessibility Assistant */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  z-index: 9999;
+  padding: 10px 15px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border: 2px solid #fff;
+  border-radius: 4px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+}
+
+/* Highlight focus for better keyboard navigation visibility */
+*:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
